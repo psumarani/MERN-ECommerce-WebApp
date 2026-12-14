@@ -43,7 +43,8 @@ project-root/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/psumarani/Full-Stack-Project-MERN-.git
+git clone https://github.com/psumarani/MERN-ECommerce-WebApp.git
+cd MERN-ECommerce-WebApp
 ```
 
 ### Frontend Setup
@@ -146,6 +147,10 @@ Notes
 - Wishlist Feature
 
 ---
+
+## License
+
+MIT - see [LICENSE](LICENSE).
 
 ## Author
 
